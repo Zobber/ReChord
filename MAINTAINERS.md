@@ -16,13 +16,6 @@ Maintainers oversee project direction, repository maintenance, review and mergin
 Automatically updated from ReChord's maintainer and merged pull requests.
 
 <!-- BEGIN RECHORD CONTRIBUTORS -->
-- [@dabestakoh](https://github.com/dabestakoh)
-- [@iamarielae](https://github.com/iamarielae)
-- [@jomzxc](https://github.com/jomzxc)
-- [@MaeSantos](https://github.com/MaeSantos)
-- [@OwPor](https://github.com/OwPor)
-- [@Jirankun](https://github.com/Jirankun)
-- [@Harunaaaah](https://github.com/Harunaaaah)
 - [@Zobber](https://github.com/Zobber)
 <!-- END RECHORD CONTRIBUTORS -->
 
